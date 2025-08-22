@@ -1,0 +1,118 @@
+# Project-wide .gitignore for Handwriting-to-LaTeX
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+mydatabase.db
+handwriting_latex.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+*.tgz
+*.tar.gz
+
+# Logs
+logs/
+*.log
+
+# Test results
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Vercel
+.vercel
+
+# PWA
+public/sw.js
+public/sw.js.map
+public/workbox-*.js
+public/workbox-*.js.map
+
+# API keys and secrets
+*.pem
+*.key
+config/secrets.json
+
+# Large files/models that shouldn't be in git
+*.model
+*.h5
+*.pkl
+*.joblib
+
+# Test images results (keep structure, not results)
+backend/test_images/results/*
+!backend/test_images/results/.gitkeep
+backend/handwritten_matrix_test_results_*.json
+backend/hybrid_*.json
+backend/*_test_*.json
+
+# Backend specific
+backend/user_corrections.json
+backend/performance_*.json
+
+# Documentation that's auto-generated
+backend/*_COMPLETE.md
+backend/*_SUMMARY.md
+backend/*_REPORT.md
